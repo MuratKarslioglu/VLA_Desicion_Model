@@ -1,0 +1,14 @@
+# Mac / Colab (eğitim ve defterler). Jetson için JetPack'in kendi PyTorch/TensorRT paketlerini kullan.
+numpy>=1.26
+scipy>=1.11
+pandas>=2.1
+matplotlib>=3.8
+scikit-learn>=1.4
+torch>=2.2
+torchvision>=0.17
+onnx>=1.16
+onnxruntime>=1.18
+jupyterlab>=4.0
+ipykernel>=6.29
+nbformat>=5.9
+nbclient>=0.10

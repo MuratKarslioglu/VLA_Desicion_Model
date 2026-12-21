@@ -1,0 +1,112 @@
+{
+  "ayarlar": {
+    "pretrained": false,
+    "freeze": false,
+    "epochs": 8,
+    "seeds": [
+      0
+    ],
+    "n_train": 2000,
+    "cihaz": "mps"
+  },
+  "ozet": {
+    "small_cnn": {
+      "parametre (M)": 0.136057,
+      "CPU gecikme (ms)": 0.5693954881,
+      "val_top1": 0.76,
+      "val_regret": 0.0023768316,
+      "val_safe_rate": 0.944,
+      "test_top1": 0.744,
+      "test_regret": 0.0034138118,
+      "test_safe_rate": 0.93,
+      "train_s": 8.3260860443
+    },
+    "mobilenet_v3_small": {
+      "parametre (M)": 0.927585,
+      "CPU gecikme (ms)": 1.8997709849,
+      "val_top1": 0.542,
+      "val_regret": 0.0141278766,
+      "val_safe_rate": 0.908,
+      "test_top1": 0.542,
+      "test_regret": 0.0150855258,
+      "test_safe_rate": 0.884,
+      "train_s": 7.4854340553
+    },
+    "efficientnet_b0": {
+      "parametre (M)": 4.008829,
+      "CPU gecikme (ms)": 3.6478120019,
+      "val_top1": 0.608,
+      "val_regret": 0.0110425716,
+      "val_safe_rate": 0.92,
+      "test_top1": 0.584,
+      "test_regret": 0.0115103591,
+      "test_safe_rate": 0.902,
+      "train_s": 29.9360051155
+    },
+    "resnet18": {
+      "parametre (M)": 11.177025,
+      "CPU gecikme (ms)": 3.0238124891,
+      "val_top1": 0.72,
+      "val_regret": 0.0034300084,
+      "val_safe_rate": 0.946,
+      "test_top1": 0.706,
+      "test_regret": 0.0042247805,
+      "test_safe_rate": 0.92,
+      "train_s": 26.5525979996
+    }
+  },
+  "kosular": [
+    {
+      "model": "small_cnn",
+      "seed": 0,
+      "train_s": 8.3260860443,
+      "val_top1": 0.76,
+      "val_top2": 0.928,
+      "val_regret": 0.0023768316,
+      "val_safe_rate": 0.944,
+      "test_top1": 0.744,
+      "test_top2": 0.902,
+      "test_regret": 0.0034138118,
+      "test_safe_rate": 0.93
+    },
+    {
+      "model": "mobilenet_v3_small",
+      "seed": 0,
+      "train_s": 7.4854340553,
+      "val_top1": 0.542,
+      "val_top2": 0.764,
+      "val_regret": 0.0141278766,
+      "val_safe_rate": 0.908,
+      "test_top1": 0.542,
+      "test_top2": 0.76,
+      "test_regret": 0.0150855258,
+      "test_safe_rate": 0.884
+    },
+    {
+      "model": "efficientnet_b0",
+      "seed": 0,
+      "train_s": 29.9360051155,
+      "val_top1": 0.608,
+      "val_top2": 0.84,
+      "val_regret": 0.0110425716,
+      "val_safe_rate": 0.92,
+      "test_top1": 0.584,
+      "test_top2": 0.812,
+      "test_regret": 0.0115103591,
+      "test_safe_rate": 0.902
+    },
+    {
+      "model": "resnet18",
+      "seed": 0,
+      "train_s": 26.5525979996,
+      "val_top1": 0.72,
+      "val_top2": 0.918,
+      "val_regret": 0.0034300084,
+      "val_safe_rate": 0.946,
+      "test_top1": 0.706,
+      "test_top2": 0.882,
+      "test_regret": 0.0042247805,
+      "test_safe_rate": 0.92
+    }
+  ]
+}

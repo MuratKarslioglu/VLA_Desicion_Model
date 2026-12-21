@@ -1,0 +1,100 @@
+{
+  "B0 rastgele": {
+    "val": {
+      "top1": 0.136,
+      "top2": 0.26,
+      "regret": 0.14899255335330963,
+      "safe_rate": 0.528
+    },
+    "test": {
+      "top1": 0.1,
+      "top2": 0.21,
+      "regret": 0.15605276823043823,
+      "safe_rate": 0.506
+    }
+  },
+  "B0 çoğunluk hücresi": {
+    "val": {
+      "top1": 0.098,
+      "top2": 0.246,
+      "regret": 0.1613720953464508,
+      "safe_rate": 0.488
+    },
+    "test": {
+      "top1": 0.11,
+      "top2": 0.248,
+      "regret": 0.14358828961849213,
+      "safe_rate": 0.498
+    }
+  },
+  "B1 kural: en az kenar": {
+    "val": {
+      "top1": 0.7,
+      "top2": 0.888,
+      "regret": 0.005237799137830734,
+      "safe_rate": 0.928
+    },
+    "test": {
+      "top1": 0.692,
+      "top2": 0.88,
+      "regret": 0.006036987528204918,
+      "safe_rate": 0.916
+    }
+  },
+  "B2 Ridge (yama puanlama)": {
+    "val": {
+      "top1": 0.752,
+      "top2": 0.928,
+      "regret": 0.0025153784081339836,
+      "safe_rate": 0.942
+    },
+    "test": {
+      "top1": 0.742,
+      "top2": 0.9,
+      "regret": 0.0036919747944921255,
+      "safe_rate": 0.922
+    }
+  },
+  "B2 Rastgele Orman": {
+    "val": {
+      "top1": 0.7,
+      "top2": 0.89,
+      "regret": 0.004215962253510952,
+      "safe_rate": 0.942
+    },
+    "test": {
+      "top1": 0.684,
+      "top2": 0.886,
+      "regret": 0.005712562706321478,
+      "safe_rate": 0.922
+    }
+  },
+  "B3 küçük CNN (CE)": {
+    "val": {
+      "top1": 0.714,
+      "top2": 0.894,
+      "regret": 0.005386706441640854,
+      "safe_rate": 0.938
+    },
+    "test": {
+      "top1": 0.686,
+      "top2": 0.876,
+      "regret": 0.007679655682295561,
+      "safe_rate": 0.906
+    }
+  },
+  "B3 küçük CNN (yumuşak hedef)": {
+    "val": {
+      "top1": 0.754,
+      "top2": 0.932,
+      "regret": 0.002226588549092412,
+      "safe_rate": 0.942
+    },
+    "test": {
+      "top1": 0.752,
+      "top2": 0.914,
+      "regret": 0.003212460083886981,
+      "safe_rate": 0.926
+    }
+  }
+}
